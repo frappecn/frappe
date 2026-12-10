@@ -241,16 +241,20 @@ jobs:
           function update_to_version() {
               version="$1"
               python_version="${2:-3.14}"
+              migration_source=upstream
 
               if [ -z "$version" ]; then
                   ref="${{ github.sha }}"
               else
                   ref="version-$version-hotfix"
+                  if [ "$GITHUB_REPOSITORY" = frappecn/frappe ]; then
+                      migration_source=https://github.com/frappe/frappe.git
+                  fi
               fi
 
-              echo "Updating to $ref"
+              echo "Updating to $ref from $migration_source"
 
-              git -C apps/frappe fetch --depth 1 upstream "$ref":"$ref"
+              git -C apps/frappe fetch --depth 1 "$migration_source" "$ref":"$ref"
               git -C apps/frappe checkout --quiet --force "$ref"
 
               if pgrep honcho > /dev/null; then
@@ -305,12 +309,15 @@ jobs:
     needs: [test, checkrun]
     if: ${{ needs.checkrun.outputs.build == 'strawberry' }}
     runs-on: ubuntu-latest
+    env:
+      CODECOV_ENABLED: ${{ secrets.CODECOV_TOKEN != '' }}
     steps:
       - name: Clone
         uses: actions/checkout@v7
       - name: Download artifacts
         uses: actions/download-artifact@v8.0.2
       - name: Upload coverage data
+        if: ${{ env.CODECOV_ENABLED == 'true' }}
         uses: codecov/codecov-action@v7
         with:
           name: Server
