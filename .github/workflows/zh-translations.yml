@@ -1,0 +1,32 @@
+name: Simplified Chinese Translations
+
+on:
+  pull_request:
+    branches: [develop]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    name: Check Simplified Chinese Translations
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 2
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.14"
+      - name: Validate and compile the translation catalog
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        run: |
+          changed=$(git diff --name-only "$BASE_SHA" HEAD -- frappe/locale/zh.po)
+          if [ -z "$changed" ]; then
+            echo "The Simplified Chinese catalog is unchanged."
+            exit 0
+          fi
+          python -m pip install Babel==2.18.0
+          python .github/helper/check_zh_translations.py "$BASE_SHA"
