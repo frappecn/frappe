@@ -1157,7 +1157,7 @@ msgstr ""
 
 #: frappe/public/js/frappe/views/workspace/workspace.js:249
 msgid "A private workspace is yours alone. Only you can see it."
-msgstr ""
+msgstr "私有工作区仅自己可见。"
 
 #: frappe/desk/doctype/document_template/document_template.py:73
 #, python-brace-format
@@ -5161,7 +5161,7 @@ msgstr ""
 
 #: frappe/www/login.html:175 frappe/www/update-password.html:76
 msgid "Back to sign in"
-msgstr ""
+msgstr "返回登录"
 
 #: frappe/public/js/print_format_builder/print_format_builder.bundle.js:124
 msgid "Back to the editor"
@@ -9146,7 +9146,7 @@ msgstr "创建并继续"
 #: frappe/templates/includes/login/login.js:106
 #: frappe/templates/includes/login/login.js:158 frappe/templates/signup.html:21
 msgid "Create Account"
-msgstr ""
+msgstr "创建账号"
 
 #: frappe/public/js/frappe/ui/address_autocomplete/autocomplete_dialog.js:49
 msgid "Create Address"
@@ -10989,7 +10989,7 @@ msgstr ""
 #: frappe/public/js/frappe/views/workspace/workspace.js:932
 #, python-brace-format
 msgid "Delete the <b>{0}</b> workspace? This cannot be undone."
-msgstr ""
+msgstr "确定删除工作区 <b>{0}</b>？此操作无法撤销。"
 
 #: frappe/public/js/print_format_builder/components/PrintFormatControls.vue:518
 #, python-brace-format
@@ -11463,7 +11463,7 @@ msgstr "没有删除"
 
 #: frappe/www/login.html:198
 msgid "Didn't receive the link?"
-msgstr ""
+msgstr "没有收到链接？"
 
 #: frappe/public/js/frappe/utils/diffview.js:57
 msgid "Diff"
@@ -13859,7 +13859,7 @@ msgstr "创建用户电子邮件时必须填写邮箱地址"
 
 #: frappe/templates/includes/login/login.js:23
 msgid "Email is required."
-msgstr ""
+msgstr "请输入邮箱地址。"
 
 #. Label of the email_notification_types (Table MultiSelect) field in DocType
 #. 'Notification Settings'
@@ -17311,11 +17311,11 @@ msgstr ""
 
 #: frappe/www/login.html:155
 msgid "Forgot Password?"
-msgstr "忘了密码？"
+msgstr "忘记密码？"
 
 #: frappe/www/login.html:37
 msgid "Forgot password?"
-msgstr ""
+msgstr "忘记密码？"
 
 #. Label of the form_builder_tab (Tab Break) field in DocType 'DocType'
 #. Option for the 'Apply To' (Select) field in DocType 'Client Script'
@@ -17637,7 +17637,7 @@ msgstr ""
 
 #: frappe/templates/includes/login/login.js:52
 msgid "Full name is required."
-msgstr ""
+msgstr "请输入姓名。"
 
 #: frappe/public/js/frappe/views/communication.js:93
 msgid "Full screen"
@@ -20165,23 +20165,23 @@ msgstr ""
 #: frappe/public/js/frappe/form/save.js:230
 #, python-brace-format
 msgid "In {0}, {1} is required in every row."
-msgstr ""
+msgstr "在「{0}」中，每一行都必须填写 {1}。"
 
 #: frappe/public/js/frappe/form/grid_import.js:1164
 #: frappe/public/js/frappe/form/save.js:236
 #, python-brace-format
 msgid "In {0}, {1} is required in row {2}."
-msgstr ""
+msgstr "在「{0}」中，第 {2} 行必须填写 {1}。"
 
 #: frappe/public/js/frappe/form/save.js:245
 #, python-brace-format
 msgid "In {0}, {1} is required in rows {2}."
-msgstr ""
+msgstr "在「{0}」中，以下行必须填写 {1}：{2}。"
 
 #: frappe/public/js/frappe/form/save.js:252
 #, python-brace-format
 msgid "In {0}, {1} is required in {2} rows."
-msgstr ""
+msgstr "在「{0}」中，有 {2} 行必须填写 {1}。"
 
 #: frappe/core/doctype/recorder/recorder_list.js:222
 msgid "Inactive"
@@ -21359,7 +21359,7 @@ msgstr ""
 
 #: frappe/templates/includes/login/login.js:371
 msgid "Invalid credentials, try again."
-msgstr ""
+msgstr "登录信息有误，请重试。"
 
 #: frappe/automation/doctype/automation_flow/automation_flow.py:234
 #: frappe/flow/doctype/flow_trigger/flow_trigger.py:117
@@ -24361,7 +24361,7 @@ msgstr ""
 
 #: frappe/public/js/frappe/views/workspace/workspace.js:596
 msgid "Manage Workspaces"
-msgstr ""
+msgstr "管理工作区"
 
 #: frappe/public/js/frappe/form/doctype_settings/tabs/global_search.js:43
 msgid "Manage priority"
@@ -26867,7 +26867,7 @@ msgstr ""
 #: frappe/www/login.py:174
 #, python-brace-format
 msgid "No active user found with email address {0}"
-msgstr ""
+msgstr "未找到使用邮箱地址 {0} 的有效账号。"
 
 #: frappe/core/page/permission_manager/permission_manager.js:624
 msgid "No activity recorded yet."
@@ -27253,7 +27253,7 @@ msgstr ""
 
 #: frappe/public/js/frappe/views/workspace/workspace.js:248
 msgid "No private workspaces yet"
-msgstr ""
+msgstr "暂无私有工作区"
 
 #: frappe/public/js/frappe/new_navigation_nudge.js:31
 msgid "No problem. You can try it anytime from Desktop Settings."
@@ -30001,7 +30001,7 @@ msgstr "需要密码，或者选择等待密码"
 
 #: frappe/templates/includes/login/login.js:27
 msgid "Password is required."
-msgstr "必须填写密码."
+msgstr "请输入密码。"
 
 #: frappe/public/js/frappe/desk.js:231
 msgid "Password missing in Email Account"
@@ -30701,7 +30701,7 @@ msgstr "请检查邮箱登录凭证"
 
 #: frappe/templates/includes/login/login.js:92
 msgid "Please check your email."
-msgstr ""
+msgstr "请查收邮件。"
 
 #: frappe/public/js/frappe/views/gantt/gantt_view.js:89
 msgid "Please configure the start field for this Doctype in the controller file."
@@ -30804,7 +30804,7 @@ msgstr "请输入有效的电子邮件地址。"
 
 #: frappe/templates/includes/login/login.js:48
 msgid "Please enter a valid email."
-msgstr ""
+msgstr "请输入有效的邮箱地址。"
 
 #: frappe/templates/includes/contact.js:15
 msgid "Please enter both your email and message so that we can get back to you. Thanks!"
@@ -30822,7 +30822,7 @@ msgstr "请输入有效的手机号"
 
 #: frappe/www/login.html:155
 msgid "Please enter your email, we'll send you password reset link"
-msgstr ""
+msgstr "请输入邮箱地址，我们会向你发送密码重置链接。"
 
 #: frappe/www/update-password.html:148
 msgid "Please enter your new password."
@@ -30839,7 +30839,7 @@ msgstr ""
 
 #: frappe/public/js/frappe/form/save.js:263
 msgid "Please fill the following mandatory fields before saving:"
-msgstr ""
+msgstr "请填写以下必填字段后再保存："
 
 #: frappe/automation/doctype/auto_repeat/auto_repeat.py:457
 #, python-brace-format
@@ -34185,7 +34185,7 @@ msgstr "分辨率：{0}"
 #: frappe/core/doctype/user_invitation/user_invitation.js:17
 #: frappe/www/login.html:198
 msgid "Resend"
-msgstr ""
+msgstr "重新发送"
 
 #: frappe/flow/doctype/flow_tool/flow_tool.py:101
 msgid "Reserved Function Name"
@@ -34204,7 +34204,7 @@ msgstr "重置"
 #: frappe/public/js/frappe/views/workspace/workspace.js:975
 #, python-brace-format
 msgid "Reset <b>{0}</b> to the standard, app-shipped version? This removes all site customizations."
-msgstr ""
+msgstr "确定将 <b>{0}</b> 恢复为应用提供的标准版本？此操作会移除当前站点对此工作区的所有自定义设置。"
 
 #: frappe/custom/doctype/customize_form/customize_form.js:147
 msgid "Reset All Customizations"
@@ -34280,7 +34280,7 @@ msgstr ""
 
 #: frappe/templates/includes/login/login.js:322
 msgid "Reset link emailed"
-msgstr ""
+msgstr "密码重置链接已发送。"
 
 #: frappe/public/js/frappe/data_import/import_tree_preview.js:518
 msgid "Reset node"
@@ -34297,7 +34297,7 @@ msgstr "重置排序"
 #: frappe/public/js/frappe/ui/sidebar/sidebar_manager.js:174
 #: frappe/public/js/frappe/views/workspace/workspace.js:329
 msgid "Reset to Standard"
-msgstr ""
+msgstr "恢复标准布局"
 
 #: frappe/public/js/frappe/form/doctype_settings/tabs/roles.js:217
 #: frappe/public/js/frappe/form/grid_row.js:413
@@ -35688,7 +35688,7 @@ msgstr ""
 
 #: frappe/public/js/frappe/views/workspace/workspace.js:1086
 msgid "Save Layout"
-msgstr ""
+msgstr "保存布局"
 
 #: frappe/public/js/frappe/views/reports/query_report.js:2346
 msgid "Save Report"
@@ -36912,7 +36912,7 @@ msgstr "发邮件给单据创建者"
 #: frappe/templates/includes/login/login.js:73
 #: frappe/templates/includes/login/login.js:157 frappe/www/login.html:171
 msgid "Send Link"
-msgstr ""
+msgstr "发送链接"
 
 #. Label of the send_me_a_copy (Check) field in DocType 'User'
 #: frappe/core/doctype/user/user.json:415
@@ -38610,7 +38610,7 @@ msgstr ""
 #: frappe/www/login.html:87 frappe/www/login.html:109 frappe/www/login.html:125
 #: frappe/www/login.html:182
 msgid "Sign In"
-msgstr ""
+msgstr "登录"
 
 #. Label of the sign_out (Button) field in DocType 'User Session Display'
 #: frappe/core/doctype/user_session_display/user_session_display.json:47
@@ -38619,7 +38619,7 @@ msgstr "退出登录"
 
 #: frappe/www/login.html:140
 msgid "Sign Up"
-msgstr ""
+msgstr "注册"
 
 #. Label of the sign_up_and_confirmation_section (Section Break) field in
 #. DocType 'Email Group'
@@ -43525,7 +43525,7 @@ msgstr ""
 
 #: frappe/templates/includes/login/login.js:373
 msgid "Too many requests. Please try again later."
-msgstr ""
+msgstr "请求过于频繁，请稍后重试。"
 
 #: frappe/core/doctype/user/user.py:1364
 msgid "Too many users signed up recently, so the registration is disabled. Please try back in an hour"
@@ -47023,7 +47023,7 @@ msgstr "欢迎{0}"
 #: frappe/www/login.html:109 frappe/www/login.html:125
 #: frappe/www/login.html:182
 msgid "Welcome! Please sign in to continue."
-msgstr ""
+msgstr "欢迎，请登录后继续。"
 
 #. Description of the 'Event' (Select) field in DocType 'Flow Trigger'
 #: frappe/flow/doctype/flow_trigger/flow_trigger.json:78
@@ -47155,7 +47155,7 @@ msgstr ""
 #: frappe/public/js/frappe/views/workspace/workspace.js:869
 #: frappe/public/js/frappe/views/workspace/workspace.js:1168
 msgid "Who can see this workspace"
-msgstr ""
+msgstr "可查看此工作区的用户"
 
 #. Description of the 'Roles' (Table MultiSelect) field in DocType 'Flow Agent'
 #: frappe/flow/doctype/flow_agent/flow_agent.json:174
@@ -47544,11 +47544,11 @@ msgstr "工作区侧边栏项目"
 
 #: frappe/public/js/frappe/views/workspace/workspace.js:989
 msgid "Workspace reset to standard"
-msgstr ""
+msgstr "工作区已恢复标准布局"
 
 #: frappe/public/js/frappe/views/workspace/workspace.js:921
 msgid "Workspace updated"
-msgstr ""
+msgstr "工作区已更新"
 
 #: frappe/public/js/frappe/views/workspace/workspace.js:1296
 #, python-brace-format
@@ -47558,7 +47558,7 @@ msgstr "工作区{0}已创建"
 #: frappe/public/js/frappe/views/workspace/workspace.js:942
 #, python-brace-format
 msgid "Workspace {0} deleted"
-msgstr ""
+msgstr "已删除工作区 {0}"
 
 #. Label of the workspace_tab (Tab Break) field in DocType 'Role'
 #. Label of the workspace_roles_html (HTML) field in DocType 'Role'
@@ -52028,4 +52028,29 @@ msgstr "PATH中未找到{}！执行备份需要此组件"
 #: frappe/public/js/frappe/file_uploader/WebLink.vue:4
 msgid "← Back to upload files"
 msgstr "返回上传文件"
+
+#: frappe/templates/signup.html:24
+msgid "Have an account? Sign in"
+msgstr "已有账号？登录"
+
+#: frappe/www/login.html:140
+msgid "Let's set up your account."
+msgstr "请填写信息以创建账号。"
+
+#: frappe/www/login.html:50
+msgid "Sign in with LDAP"
+msgstr "使用 LDAP 登录"
+
+#: frappe/www/login.html:55
+msgid "Sign in with email link"
+msgstr "使用邮箱链接登录"
+
+#: frappe/www/login.html:203
+msgid "Sign in with password"
+msgstr "使用密码登录"
+
+#: frappe/www/login.html:67
+#, python-brace-format
+msgid "Sign in with {0}"
+msgstr "使用 {0} 登录"
 
