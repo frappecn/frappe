@@ -1615,7 +1615,7 @@ msgstr "访问令牌URL"
 
 #: frappe/core/doctype/role/role.js:638
 msgid "Access added."
-msgstr ""
+msgstr "已添加访问权限。"
 
 #: frappe/auth.py:531
 msgid "Access not allowed from this IP Address"
@@ -2002,7 +2002,7 @@ msgstr "新建权限规则"
 
 #: frappe/core/doctype/role/role.js:717
 msgid "Add Page"
-msgstr ""
+msgstr "添加页面"
 
 #: frappe/desk/doctype/event/event.js:40
 msgid "Add Participants"
@@ -2010,7 +2010,7 @@ msgstr "添加参与者"
 
 #: frappe/core/doctype/role/role.js:431
 msgid "Add Permission"
-msgstr ""
+msgstr "添加权限"
 
 #: frappe/public/js/frappe/ui/permission_dialog.js:161
 #, python-brace-format
@@ -2029,7 +2029,7 @@ msgstr "添加 Reply-To 头"
 
 #: frappe/core/doctype/role/role.js:687
 msgid "Add Report"
-msgstr ""
+msgstr "添加报表"
 
 #: frappe/core/doctype/user/user.py:1056
 #: frappe/core/doctype/user/user_list.js:72
@@ -2101,7 +2101,7 @@ msgstr "添加退订链接"
 
 #: frappe/core/doctype/role/role.js:205
 msgid "Add User"
-msgstr ""
+msgstr "添加用户"
 
 #: frappe/public/js/frappe/form/doctype_settings/tabs/user_permissions.js:100
 msgid "Add User Permission"
@@ -2114,7 +2114,7 @@ msgstr "添加用户权限限制"
 #: frappe/core/doctype/role/role.js:253
 #, python-brace-format
 msgid "Add User to {0}"
-msgstr ""
+msgstr "为角色 {0} 添加用户"
 
 #. Label of the add_video_conferencing (Check) field in DocType 'Event'
 #: frappe/desk/doctype/event/event.json:292
@@ -2123,7 +2123,7 @@ msgstr "添加视频会议"
 
 #: frappe/core/doctype/role/role.js:748
 msgid "Add Workspace"
-msgstr ""
+msgstr "添加工作区"
 
 #. Label of the add_x_original_from (Check) field in DocType 'Email Account'
 #: frappe/email/doctype/email_account/email_account.json:725
@@ -2315,7 +2315,7 @@ msgstr "发送邮件至{0}参与此活动"
 #: frappe/core/doctype/user/user_list.js:73
 #, python-brace-format
 msgid "Add to {0} Users"
-msgstr ""
+msgstr "添加到 {0} 名用户"
 
 #: frappe/public/js/frappe/views/kanban/kanban_column.html:21
 #: frappe/public/js/frappe/views/kanban/kanban_column.html:25
@@ -2340,7 +2340,7 @@ msgstr "添加{0}"
 #: frappe/core/doctype/role/role.js:622
 #, python-brace-format
 msgid "Add {0} Access to {1}"
-msgstr ""
+msgstr "为 {1} 添加{0}访问权限"
 
 #: frappe/public/js/frappe/views/workspace/workspace.js:510
 #, python-brace-format
@@ -2844,7 +2844,7 @@ msgstr "工作流所有状态与角色，单据状态0 表示\"已保存\"，1�
 
 #: frappe/desk/page/setup_wizard/setup_wizard.js:370
 msgid "All set! Opening your workspace"
-msgstr ""
+msgstr "设置完成，正在打开工作区"
 
 #: frappe/email/doctype/email_account/email_account_list.js:323
 #: ui/src/components/EmailAccounts/GmailConnect.vue:231
@@ -3364,7 +3364,7 @@ msgstr "允许用户为相应单据类型的任意字段启用掩码属性。"
 
 #: frappe/desk/page/setup_wizard/setup_wizard.py:68
 msgid "Almost done"
-msgstr ""
+msgstr "即将完成"
 
 #: frappe/public/js/frappe/form/toolbar.js:810
 #, python-brace-format
@@ -5873,11 +5873,11 @@ msgstr "批量操作最多支持500个文档。"
 
 #: frappe/core/doctype/user/user.py:1789
 msgid "Bulk role assignment is limited to 500 users at a time."
-msgstr ""
+msgstr "每次最多可为 500 名用户批量分配角色。"
 
 #: frappe/core/doctype/user/user.py:1821
 msgid "Bulk role unassignment is limited to 500 users at a time."
-msgstr ""
+msgstr "每次最多可为 500 名用户批量移除角色。"
 
 #: frappe/model/workflow.py:390
 #, python-brace-format
@@ -8880,7 +8880,7 @@ msgstr ""
 
 #: frappe/core/doctype/role/role.js:71
 msgid "Could not load this section. Please refresh the page."
-msgstr ""
+msgstr "无法加载此区域，请刷新页面。"
 
 #: frappe/public/js/frappe/form/doctype_settings/list_panel.js:282
 #: frappe/public/js/frappe/form/doctype_settings/registry.js:134
@@ -9210,7 +9210,7 @@ msgstr "新建看板面板"
 
 #: frappe/core/doctype/role/role.js:297
 msgid "Create New User"
-msgstr ""
+msgstr "新建用户"
 
 #: frappe/core/doctype/user/user.js:287
 msgid "Create User Email"
@@ -9293,7 +9293,7 @@ msgstr "创建或修改工作流"
 
 #: frappe/desk/page/setup_wizard/setup_wizard.js:616
 msgid "Create your account"
-msgstr ""
+msgstr "创建账号"
 
 #: frappe/public/js/frappe/list/list_view.js:928
 #, python-brace-format
@@ -12169,7 +12169,7 @@ msgstr "文档类型不可修改，请使用 {0}"
 
 #: frappe/core/doctype/role/role.js:427
 msgid "DocTypes this role can access."
-msgstr ""
+msgstr "此角色可访问的单据类型。"
 
 #. Label of the dock_mode (Select) field in DocType 'User'
 #. Name of a DocType
@@ -15431,11 +15431,11 @@ msgstr ""
 
 #: frappe/core/doctype/role/role.js:643
 msgid "Failed to add access."
-msgstr ""
+msgstr "无法添加访问权限。"
 
 #: frappe/core/doctype/role/role.js:287
 msgid "Failed to add user."
-msgstr ""
+msgstr "无法添加用户。"
 
 #: frappe/utils/synchronization.py:46
 #, python-brace-format
@@ -15458,7 +15458,7 @@ msgstr "无法连接服务器"
 
 #: frappe/core/doctype/role/role.js:338
 msgid "Failed to create user."
-msgstr ""
+msgstr "无法创建用户。"
 
 #: frappe/auth.py:750
 msgid "Failed to decode token, please provide a valid base64-encoded token."
@@ -17901,7 +17901,7 @@ msgstr "从Gravatar.com网站获取您的个人图标，"
 #: frappe/desk/page/setup_wizard/setup_wizard.js:359
 #: frappe/desk/page/setup_wizard/setup_wizard.js:484
 msgid "Getting started"
-msgstr ""
+msgstr "开始设置"
 
 #. Label of the git_branch (Data) field in DocType 'Installed Application'
 #: frappe/core/doctype/installed_application/installed_application.json:23
@@ -18770,7 +18770,7 @@ msgstr ""
 #: frappe/desk/page/setup_wizard/setup_wizard.js:530
 #, python-brace-format
 msgid "Hi {0}, let's get the basics right"
-msgstr ""
+msgstr "你好，{0}！先来完成基本设置"
 
 #. Label of the hidden (Check) field in DocType 'DocField'
 #. Label of the hidden (Check) field in DocType 'DocType Action'
@@ -23161,7 +23161,7 @@ msgstr ""
 #: frappe/core/doctype/role/role.js:311
 #, python-brace-format
 msgid "Leave empty to grant {0} directly."
-msgstr ""
+msgstr "留空可直接分配角色 {0}。"
 
 #: frappe/core/doctype/communication/mixins.py:236
 #: frappe/email/doctype/email_account/email_account.py:846
@@ -23257,11 +23257,11 @@ msgstr "让我们避免重复的字、词"
 
 #: frappe/desk/page/setup_wizard/setup_wizard.js:531
 msgid "Let's get the basics right"
-msgstr ""
+msgstr "先来完成基本设置"
 
 #: frappe/desk/page/setup_wizard/setup_wizard.js:129
 msgid "Let's get your workspace ready. It only takes a few minutes."
-msgstr ""
+msgstr "我们来设置工作区，只需几分钟。"
 
 #: frappe/www/login.html:140
 msgid "Let's setup your account."
@@ -26824,7 +26824,7 @@ msgstr "没有结果"
 
 #: frappe/core/doctype/role/role.js:173
 msgid "No Role Profiles include this role."
-msgstr ""
+msgstr "没有岗位包含此角色。"
 
 #: frappe/core/doctype/user/user.py:1053
 msgid "No Roles Specified"
@@ -27009,7 +27009,7 @@ msgstr ""
 
 #: frappe/core/doctype/role/role.js:428
 msgid "No documents added."
-msgstr ""
+msgstr "尚未添加单据类型。"
 
 #: frappe/public/js/frappe/ui/toolbar/search.js:109
 #, python-brace-format
@@ -27018,7 +27018,7 @@ msgstr "未找到标记为{0}的文档"
 
 #: frappe/core/doctype/role/role.js:430
 msgid "No documents found."
-msgstr ""
+msgstr "未找到单据类型。"
 
 #: frappe/public/js/frappe/form/grid.js:1386
 msgid "No editable fields available for bulk edit."
@@ -27185,7 +27185,7 @@ msgstr ""
 
 #: frappe/core/doctype/role/role.js:716
 msgid "No pages found."
-msgstr ""
+msgstr "未找到页面。"
 
 #: frappe/__init__.py:810 frappe/client.py:135 frappe/client.py:177
 #, python-brace-format
@@ -27315,7 +27315,7 @@ msgstr ""
 
 #: frappe/core/doctype/role/role.js:686
 msgid "No reports found."
-msgstr ""
+msgstr "未找到报表。"
 
 #: frappe/public/js/frappe/ui/components/combobox.js:1190
 #: frappe/public/js/vue-components/Autocomplete.vue:66
@@ -27443,7 +27443,7 @@ msgstr ""
 
 #: frappe/core/doctype/role/role.js:204
 msgid "No users have this role."
-msgstr ""
+msgstr "没有用户拥有此角色。"
 
 #: frappe/public/js/frappe/data_import/import_tree_preview.js:127
 msgid "No valid tree nodes found in the import file."
@@ -27468,7 +27468,7 @@ msgstr ""
 
 #: frappe/core/doctype/role/role.js:747
 msgid "No workspaces found."
-msgstr ""
+msgstr "未找到工作区。"
 
 #: frappe/public/js/frappe/views/workspace/workspace.js:708
 msgid "No workspaces in this module."
@@ -28707,7 +28707,7 @@ msgstr "仅限"
 #: frappe/core/doctype/role/role.js:467
 #: frappe/public/js/frappe/ui/permission_dialog.js:288
 msgid "Only if Creator"
-msgstr ""
+msgstr "仅限创建者"
 
 #: frappe/core/doctype/data_export/exporter.py:194
 msgid "Only mandatory fields are necessary for new records. You can delete non-mandatory columns if you wish."
@@ -29749,7 +29749,7 @@ msgstr "页面"
 
 #: frappe/core/doctype/role/role.js:713
 msgid "Pages this role can access."
-msgstr ""
+msgstr "此角色可访问的页面。"
 
 #. Label of the paper_height (Float) field in DocType 'Print Format'
 #: frappe/printing/doctype/print_format/print_format.json:356
@@ -30323,7 +30323,7 @@ msgstr ""
 #: frappe/core/doctype/role/role.js:554
 #: frappe/public/js/frappe/form/doctype_settings/tabs/roles.js:173
 msgid "Permission row not found after conversion. Please refresh."
-msgstr ""
+msgstr "转换后找不到权限记录，请刷新页面。"
 
 #: frappe/public/js/frappe/ui/permission_dialog.js:342
 msgid "Permission updated."
@@ -33509,7 +33509,7 @@ msgstr ""
 #: frappe/core/doctype/user/user_list.js:86
 #: frappe/core/doctype/user/user_list.js:92
 msgid "Remove Roles"
-msgstr ""
+msgstr "移除角色"
 
 #: frappe/custom/doctype/customize_form/customize_form.js:149
 msgid "Remove all customizations?"
@@ -33545,7 +33545,7 @@ msgstr ""
 #: frappe/core/doctype/user/user_list.js:87
 #, python-brace-format
 msgid "Remove from {0} Users"
-msgstr ""
+msgstr "从 {0} 名用户中移除"
 
 #: frappe/public/js/frappe/form/sidebar/user_image.js:82
 msgid "Remove image"
@@ -33579,7 +33579,7 @@ msgstr "移除标签页"
 #: frappe/core/doctype/role/role.js:611
 #, python-brace-format
 msgid "Remove this role's access to {0}?"
-msgstr ""
+msgstr "确定移除此角色对 {0} 的访问权限？"
 
 #: frappe/public/js/frappe/ui/permission_dialog.js:357
 #, python-brace-format
@@ -33594,7 +33594,7 @@ msgstr ""
 #: frappe/core/doctype/role/role.js:402
 #, python-brace-format
 msgid "Remove {0} from this role?"
-msgstr ""
+msgstr "确定移除用户 {0} 的此角色？"
 
 #. Option for the 'Status' (Select) field in DocType 'Permission Log'
 #: frappe/core/doctype/doctype_layout/doctype_layout.js:110
@@ -34046,7 +34046,7 @@ msgstr "报表已加入队列"
 
 #: frappe/core/doctype/role/role.js:683
 msgid "Reports this role can access."
-msgstr ""
+msgstr "此角色可访问的报表。"
 
 #. Description of a DocType
 #: frappe/workflow/doctype/workflow_document_state/workflow_document_state.json:4
@@ -34745,7 +34745,7 @@ msgstr "'工作台用户'角色将赋予所有系统用户。"
 
 #: frappe/core/doctype/role/role.js:361
 msgid "Role Managed by Role Profile"
-msgstr ""
+msgstr "此角色由岗位管理"
 
 #. Label of the role_name (Data) field in DocType 'Role'
 #. Label of the role_profile (Data) field in DocType 'Role Profile'
@@ -34809,7 +34809,7 @@ msgstr "角色配置文件"
 
 #: frappe/core/doctype/role/role.js:172
 msgid "Role Profiles that include this role."
-msgstr ""
+msgstr "包含此角色的岗位。"
 
 #. Label of the role_and_level (Section Break) field in DocType 'Custom
 #. DocPerm'
@@ -34822,7 +34822,7 @@ msgstr "角色和级别"
 #: frappe/core/doctype/user/user.py:1800
 #, python-brace-format
 msgid "Role assignment for {0} users has been queued in the background."
-msgstr ""
+msgstr "已将为 {0} 名用户分配角色的任务加入后台队列。"
 
 #: frappe/core/doctype/user/user.py:484
 #, python-brace-format
@@ -34832,7 +34832,7 @@ msgstr "已根据用户类型{0}设置角色"
 #: frappe/core/doctype/user/user.py:1832
 #, python-brace-format
 msgid "Role removal for {0} users has been queued in the background."
-msgstr ""
+msgstr "已将为 {0} 名用户移除角色的任务加入后台队列。"
 
 #. Label of the roles (Table) field in DocType 'Page'
 #. Label of the roles (Table) field in DocType 'Report'
@@ -34908,17 +34908,17 @@ msgstr ""
 
 #: frappe/core/doctype/user/user.py:1853
 msgid "Roles must be a list of string identifiers."
-msgstr ""
+msgstr "角色必须以字符串标识符列表提供。"
 
 #: frappe/core/doctype/user/user.py:1806
 #, python-brace-format
 msgid "Roles successfully added to {0} users."
-msgstr ""
+msgstr "已为 {0} 名用户添加角色。"
 
 #: frappe/core/doctype/user/user.py:1838
 #, python-brace-format
 msgid "Roles successfully removed from {0} users."
-msgstr ""
+msgstr "已为 {0} 名用户移除角色。"
 
 #: frappe/public/js/frappe/views/treeview.js:625
 msgid "Root records can't be deleted"
@@ -35739,7 +35739,7 @@ msgstr "保存文档。"
 
 #: frappe/core/doctype/role/role.js:137
 msgid "Save the role first to view this information."
-msgstr ""
+msgstr "请先保存角色，再查看此信息。"
 
 #: frappe/public/js/print_format_builder/components/inspector/FieldInspector.vue:102
 msgid "Save version"
@@ -35806,7 +35806,7 @@ msgstr "保存将导出此文档及其关联步骤为JSON格式。"
 
 #: frappe/desk/page/setup_wizard/setup_wizard.py:48
 msgid "Saving your language and region"
-msgstr ""
+msgstr "正在保存语言和地区设置"
 
 #: frappe/public/js/form_builder/store.js:520
 #: frappe/public/js/form_builder/store.js:550
@@ -36768,7 +36768,7 @@ msgstr "选择要移除分配的记录"
 
 #: frappe/core/doctype/user/user_list.js:26
 msgid "Select records to update roles"
-msgstr ""
+msgstr "请选择要更新角色的用户"
 
 #: frappe/core/page/component_explorer/component_explorer.js:316
 #: frappe/core/page/component_explorer/component_explorer.js:328
@@ -37716,7 +37716,7 @@ msgstr ""
 
 #: frappe/desk/page/setup_wizard/setup_wizard.js:447
 msgid "Setting things up"
-msgstr ""
+msgstr "正在进行初始设置"
 
 #: frappe/contacts/doctype/address_template/address_template.py:35
 msgid "Setting this Address Template as default as there is no other default"
@@ -37728,7 +37728,7 @@ msgstr "设置全局搜索单据"
 
 #: frappe/desk/page/setup_wizard/setup_wizard.py:328
 msgid "Setting up your apps"
-msgstr ""
+msgstr "正在设置应用"
 
 #. Label of the settings_section (Section Break) field in DocType 'Automation
 #. Flow'
@@ -37835,7 +37835,7 @@ msgstr ""
 
 #: frappe/desk/page/setup_wizard/setup_wizard.py:139
 msgid "Setup is already in progress. Please try again in a moment."
-msgstr ""
+msgstr "正在进行初始设置，请稍后重试。"
 
 #: frappe/core/page/component_explorer/component_explorer.js:2352
 #: frappe/core/page/component_explorer/component_explorer.js:2494
@@ -37867,7 +37867,7 @@ msgstr "分享给"
 
 #: frappe/desk/page/setup_wizard/setup_wizard.js:566
 msgid "Share usage data to help us improve"
-msgstr ""
+msgstr "分享使用数据，帮助我们改进"
 
 #: frappe/public/js/frappe/form/sidebar/share.js:64
 #, python-brace-format
@@ -42257,7 +42257,7 @@ msgstr ""
 
 #: frappe/desk/page/setup_wizard/setup_wizard.js:532
 msgid "These set how dates, numbers and money look across the app."
-msgstr ""
+msgstr "这些设置决定应用中日期、数字和金额的显示格式。"
 
 #. Description of the 'LDAP Custom Settings' (Section Break) field in DocType
 #. 'LDAP Settings'
@@ -42360,7 +42360,7 @@ msgstr ""
 
 #: frappe/desk/page/setup_wizard/setup_wizard.js:448
 msgid "This can take a minute. Please keep this page open."
-msgstr ""
+msgstr "这可能需要一点时间，请保持页面打开。"
 
 #: frappe/public/js/print_format_builder/stores/index.js:406
 #, python-brace-format
@@ -42740,15 +42740,15 @@ msgstr "此请求尚未得到用户的批准。"
 
 #: frappe/core/doctype/role/role.js:714
 msgid "This role does not have access to any pages."
-msgstr ""
+msgstr "此角色没有任何页面的访问权限。"
 
 #: frappe/core/doctype/role/role.js:684
 msgid "This role does not have access to any reports."
-msgstr ""
+msgstr "此角色没有任何报表的访问权限。"
 
 #: frappe/core/doctype/role/role.js:745
 msgid "This role does not have access to any workspaces."
-msgstr ""
+msgstr "此角色没有任何工作区的访问权限。"
 
 #. Description of the 'Added' (Check) field in DocType 'Dock Item'
 #: frappe/desk/doctype/dock_item/dock_item.json:59
@@ -42802,7 +42802,7 @@ msgstr ""
 
 #: frappe/desk/page/setup_wizard/setup_wizard.py:115
 msgid "This site's setup must run through the built-in wizard."
-msgstr ""
+msgstr "此站点必须通过内置向导完成设置。"
 
 #: frappe/www/attribution.html:7
 msgid "This software is built on top of many open source packages."
@@ -45633,7 +45633,7 @@ msgstr ""
 
 #: frappe/core/doctype/role/role.js:282
 msgid "User added."
-msgstr ""
+msgstr "已添加用户。"
 
 #. Description of the 'Allow Login using Mobile Number' (Check) field in
 #. DocType 'System Settings'
@@ -45649,7 +45649,7 @@ msgstr "用户可以使用电子邮件ID或用户名登录"
 
 #: frappe/core/doctype/role/role.js:333
 msgid "User created."
-msgstr ""
+msgstr "已创建用户。"
 
 #: frappe/auth.py:196 frappe/utils/user.py:342
 msgid "User does not exist"
@@ -45807,11 +45807,11 @@ msgstr ""
 
 #: frappe/core/doctype/user/user.py:1850
 msgid "Users must be a list of string identifiers."
-msgstr ""
+msgstr "用户必须以字符串标识符列表提供。"
 
 #: frappe/core/doctype/role/role.js:203
 msgid "Users who have this role."
-msgstr ""
+msgstr "拥有此角色的用户。"
 
 #: frappe/public/js/frappe/views/workspace/workspace.js:876
 #: frappe/public/js/frappe/views/workspace/workspace.js:1202
@@ -46560,17 +46560,17 @@ msgstr ""
 #: frappe/desk/page/setup_wizard/setup_wizard.py:74
 #: frappe/desk/page/setup_wizard/setup_wizard.py:205
 msgid "We couldn't finish setting things up"
-msgstr ""
+msgstr "设置未能完成"
 
 #: frappe/desk/page/setup_wizard/setup_wizard.py:329
 #: frappe/desk/page/setup_wizard/setup_wizard.py:334
 msgid "We couldn't finish setting up your apps"
-msgstr ""
+msgstr "未能完成应用设置"
 
 #: frappe/desk/page/setup_wizard/setup_wizard.py:49
 #: frappe/desk/page/setup_wizard/setup_wizard.py:54
 msgid "We couldn't save your language and region"
-msgstr ""
+msgstr "未能保存语言和地区设置"
 
 #: frappe/desk/doctype/workspace/workspace.js:39
 msgid "We do not allow editing of this document."
@@ -47570,7 +47570,7 @@ msgstr "工作区"
 
 #: frappe/core/doctype/role/role.js:744
 msgid "Workspaces this role can access."
-msgstr ""
+msgstr "此角色可访问的工作区。"
 
 #: frappe/desk/page/workspace_restore/workspace_restore.js:47
 msgid "Workspaces this site edited before the upgrade, as recorded in their version history. Restoring writes the edit as a customization, so the workspace shows it again at its usual address."
@@ -48563,7 +48563,7 @@ msgstr ""
 
 #: frappe/desk/page/setup_wizard/setup_wizard.js:617
 msgid "You'll use these details to sign in."
-msgstr ""
+msgstr "请使用这些信息登录。"
 
 #: frappe/public/js/frappe/widgets/onboarding_widget.js:471
 msgid "You're all set."
@@ -51738,7 +51738,7 @@ msgstr ""
 #: frappe/core/doctype/role/role.js:364
 #, python-brace-format
 msgid "{0}'s roles come from the Role Profile {1}. Edit that to change this."
-msgstr ""
+msgstr "用户 {0} 的角色由岗位 {1} 分配。如需调整，请编辑该岗位。"
 
 #: frappe/model/document.py:3840
 #, python-brace-format
