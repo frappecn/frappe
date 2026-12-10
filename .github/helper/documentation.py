@@ -1,3 +1,4 @@
+import os
 import sys
 from urllib.parse import urlparse
 
@@ -41,9 +42,12 @@ def contains_documentation_link(body: str) -> bool:
 
 
 def check_pull_request(number: str) -> "tuple[int, str]":
-	response = requests.get(f"https://api.github.com/repos/frappe/frappe/pulls/{number}")
-	if not response.ok:
-		return 0, "Pull Request Not Found! ⚠️"
+	repository = os.environ["GITHUB_REPOSITORY"]
+	api_url = os.environ.get("GITHUB_API_URL", "https://api.github.com")
+	token = os.environ.get("GITHUB_TOKEN")
+	headers = {"Authorization": f"Bearer {token}"} if token else {}
+	response = requests.get(f"{api_url}/repos/{repository}/pulls/{number}", headers=headers, timeout=15)
+	response.raise_for_status()
 
 	payload = response.json()
 	title = (payload.get("title") or "").lower().strip()
