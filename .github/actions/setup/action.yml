@@ -1,6 +1,9 @@
 name: 'Setup Environment'
 description: 'Sets up the environment for Frappe development'
 inputs:
+  source-ref:
+    description: 'Frappe commit to install, defaulting to the workflow checkout'
+    required: false
   python-version:
     description: 'Python version to use'
     required: false
@@ -54,6 +57,7 @@ runs:
     uses: actions/checkout@v6
     with:
       path: frappe-src
+      ref: ${{ inputs.source-ref }}
 
   - name: Setup Python
     uses: actions/setup-python@v6
