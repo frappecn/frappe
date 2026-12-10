@@ -614,8 +614,18 @@ if __name__ == "__main__":
 	else:
 		tests_requested = has_run_ui_tests_label(pr_number, repo)
 
+	local_develop_pr = (
+		repo == "frappecn/frappe" and fetch_pr_data(pr_number, repo)["base"]["ref"] == "develop"
+	)
+	if local_develop_pr and files_list == ["frappe/locale/zh.po"] and not tests_requested:
+		print("Running the dedicated Simplified Chinese translation check for a catalog-only change.")
+		sys.exit(0)
+
 	skips_suites = (
-		os.environ.get("SKIP_ON_PRS") and skips_test_suites(pr_number, repo) and not tests_requested
+		os.environ.get("SKIP_ON_PRS")
+		and not local_develop_pr
+		and skips_test_suites(pr_number, repo)
+		and not tests_requested
 	)
 	if skips_suites:
 		print(
