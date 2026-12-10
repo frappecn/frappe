@@ -1,41 +1,21 @@
-# How CI works on develop
+# frappecn/frappe 的持续集成
 
-## Develop merges through a merge queue
+`frappecn/develop` 用于同步官方 `frappe/frappe` 的 `develop`。`develop` 用于本地开发，贡献者的 PR 以它为目标分支。提交标题使用 Conventional Commits 的英文前缀和中文描述，例如 `fix: 修正工作区菜单的简体中文译文`。
 
-Pull requests into develop merge through GitHub's merge queue. Click **Merge when ready** on a pull request and GitHub tests it on top of the latest develop and the pull requests queued before it.
+## 检查 PR
 
-- If the tests pass, the pull request merges on its own. You don't need to update your branch or wait.
-- If they fail, the pull request leaves the queue and nothing is merged. The pull request's timeline links the failed run. Fix it and click **Merge when ready** again.
+在 PR 的 **Checks** 中确认实际执行的作业和结果。Server、UI 和 Linters 的工作流文件保存在 [workflows](workflows/) 中。
 
-The full suites also run on develop every night.
+需要扩大测试范围时，可在 PR 上添加以下标签并重新运行对应的工作流。测试计划会重新读取标签。
 
-## Tests on your pull request
+| 标签 | 工作流 |
+| --- | --- |
+| `run-full-ci` | Server 和 UI |
+| `Run Server Tests` | Server |
+| `Run UI Tests` | UI |
 
-Pull requests into develop and desk-v2 run only the linters. To run the server and UI test suites on your pull request, add a label:
+## 上游自动化
 
-| Label                               | What it does                                                                                                                                                     |
-| ----------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `run-full-ci`                       | Runs the full server and UI suites on your pull request. Use it for risky changes.                                                                               |
-| `Run Server Tests` / `Run UI Tests` | Runs the full server or UI suite on your pull request.                                                                                                           |
-| `fixes-develop`                     | desk-v2 only: your pull request fixes a failing desk-v2. It runs in full whichever suite is failing on desk-v2, and it can merge once those tests pass.          |
+[upstream-workflows](upstream-workflows/) 保留官方仓库的工作流配置作为参考。这个目录里的工作流不会被 GitHub Actions 执行。
 
-You can add a label any time. It restarts your tests within a minute, no push needed.
-
-## desk-v2 is tested every hour
-
-desk-v2 has no merge queue. Every hour, if desk-v2 has new commits, the full suites run on desk-v2: the server suite when server files changed, the UI suite when frontend files changed.
-
-Every open desk-v2 pull request has a **Desk-v2 status** check:
-
-- Green, "desk-v2 is passing": you can merge.
-- Red, "desk-v2 is failing": something already merged broke desk-v2. The check links to the failed job, which shows the error. Open a pull request with the fix and add the `fixes-develop` label.
-
-When desk-v2 goes green again, every pull request turns green on its own.
-
-To re-test desk-v2 at any other time: open the **Actions** tab of the repo, click **Develop Tests** in the list on the left, then click the **Run workflow** button on the right.
-
-## Settings
-
-- Merge queue: the develop branch protection rule in the repository settings.
-- How often desk-v2 is tested: the `cron` at the top of `.github/workflows/develop-status.yml`.
-- Label names: the top of `.github/helper/roulette.py`, and the label checks in `.github/workflows/develop-status.yml`.
+其中包括依赖官方账号、机器人、Crowdin 项目、发布分支的任务，以及使用 `pull_request_target` 的自动审阅、标签和状态更新任务。本仓库的 PR 由维护者审阅。需要发布或同步翻译时，先针对本仓库配置相应的目标和权限，再启用相关工作流。
