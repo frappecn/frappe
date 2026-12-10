@@ -58,7 +58,7 @@ msgstr ""
 #: frappe/core/doctype/data_import/importer.py:1929
 #, python-brace-format
 msgid "\"{0}\" does not match any field. Map it in the Preview step, otherwise it will be ignored."
-msgstr ""
+msgstr "“{0}”未匹配任何字段。请在预览步骤中为其选择对应字段，否则该列将被忽略。"
 
 #: frappe/utils/csvutils.py:278
 #, python-brace-format
@@ -68,12 +68,12 @@ msgstr "“ {0}”不是有效的Google表格网址"
 #: frappe/core/doctype/data_import/importer.py:1652
 #, python-brace-format
 msgid "\"{0}\" is not a valid date. Use {1}"
-msgstr ""
+msgstr "“{0}”不是有效的日期，请使用 {1} 格式。"
 
 #: frappe/core/doctype/data_import/importer.py:1668
 #, python-brace-format
 msgid "\"{0}\" is not a valid datetime. Use {1}"
-msgstr ""
+msgstr "“{0}”不是有效的日期和时间，请使用 {1} 格式。"
 
 #: frappe/core/doctype/data_import/importer.py:1700
 #, python-brace-format
@@ -247,7 +247,7 @@ msgstr ""
 #: frappe/public/js/data_import_wizard.bundle.js:86
 #, python-brace-format
 msgid ".csv, .xlsx up to {0} MB"
-msgstr ""
+msgstr "支持 .csv 和 .xlsx 文件，最大 {0} MB"
 
 #: frappe/public/js/print_format_builder/components/PrintSettingsPanel.vue:163
 #, python-brace-format
@@ -325,7 +325,7 @@ msgstr "1天前"
 
 #: frappe/public/js/frappe/ui/filters/filter_list.js:681
 msgid "1 filter applied"
-msgstr ""
+msgstr "已应用 1 个筛选条件"
 
 #: frappe/public/js/frappe/form/reminders.js:17
 msgid "1 hour"
@@ -362,7 +362,7 @@ msgstr "将导出一笔记录"
 #: frappe/public/js/data_import_wizard.bundle.js:124
 #: frappe/public/js/frappe/data_import/import_preview.js:493
 msgid "1 row"
-msgstr ""
+msgstr "1 行"
 
 #: frappe/public/js/frappe/form/footer/version_timeline_content_builder.js:323
 #, python-brace-format
@@ -395,7 +395,7 @@ msgstr "1秒前"
 
 #: frappe/public/js/frappe/list/list_view.js:106
 msgid "1 uploaded file is waiting for review."
-msgstr ""
+msgstr "有 1 个已上传的文件待审核。"
 
 #: frappe/public/js/frappe/data_import/import_tree_preview.js:138
 msgid "1 warning found."
@@ -2240,7 +2240,7 @@ msgstr ""
 
 #: frappe/public/js/frappe/list/list_view.js:589
 msgid "Add many from a spreadsheet"
-msgstr ""
+msgstr "从电子表格批量导入"
 
 #: frappe/public/js/frappe/form/grid.js:147
 msgid "Add multiple"
@@ -4435,7 +4435,7 @@ msgstr "添加一个网址"
 
 #: frappe/public/js/data_import_wizard.bundle.js:999
 msgid "Attach an import file to validate rows and mappings."
-msgstr ""
+msgstr "请附加导入文件，以检查数据行和字段映射。"
 
 #: frappe/flow/doctype/flow_session_attachment/flow_session_attachment.py:100
 #, python-brace-format
@@ -4998,7 +4998,7 @@ msgstr ""
 #: frappe/public/js/frappe/data_import/data_exporter.js:382
 #, python-brace-format
 msgid "Autoname: {0}"
-msgstr ""
+msgstr "自动命名字段：{0}"
 
 #: frappe/public/js/print_format_builder/stores/useDraftSave.js:202
 msgid "Autosave failed"
@@ -6936,7 +6936,7 @@ msgstr "勾选以显示完整数值（例如：1,234,567而非1.2M）。"
 
 #: frappe/public/js/data_import_wizard.bundle.js:984
 msgid "Checking import file for issues..."
-msgstr ""
+msgstr "正在检查导入文件…"
 
 #: frappe/public/js/frappe/desk.js:254
 msgid "Checking one moment"
@@ -7066,23 +7066,23 @@ msgstr "选择所有用户使用的身份验证方法"
 
 #: frappe/public/js/frappe/ui/filters/filter_list.js:306
 msgid "Choose date"
-msgstr ""
+msgstr "选择日期"
 
 #: frappe/public/js/frappe/ui/filters/filter_list.js:308
 msgid "Choose date and time"
-msgstr ""
+msgstr "选择日期和时间"
 
 #: frappe/public/js/frappe/ui/filters/filter_list.js:307
 msgid "Choose dates"
-msgstr ""
+msgstr "选择日期范围"
 
 #: frappe/public/js/frappe/ui/filters/filter_list.js:242
 msgid "Choose field"
-msgstr ""
+msgstr "选择字段"
 
 #: frappe/public/js/frappe/ui/filters/filter_list.js:308
 msgid "Choose time"
-msgstr ""
+msgstr "选择时间"
 
 #: frappe/public/js/frappe/ui/user_settings_dialog.js:490
 msgid "Choose whether forms should be displayed in compact or full width."
@@ -7245,11 +7245,11 @@ msgstr "清除用户权限限制"
 #: frappe/public/js/frappe/ui/filters/filter_list.js:97
 #: frappe/public/js/frappe/ui/filters/filter_list.js:889
 msgid "Clear all"
-msgstr ""
+msgstr "全部清除"
 
 #: frappe/public/js/frappe/ui/filters/filter_list.js:26
 msgid "Clear all filters"
-msgstr ""
+msgstr "清除所有筛选条件"
 
 #: frappe/public/js/frappe/ui/keyboard.js:305
 msgid "Clear cache and reload"
@@ -7265,7 +7265,7 @@ msgstr ""
 
 #: frappe/public/js/frappe/list/list_view.js:924
 msgid "Clear the filters to see all records."
-msgstr ""
+msgstr "清除筛选条件后可查看全部记录。"
 
 #: frappe/website/doctype/web_page/web_page.py:219
 msgid "Clearing end date, as it cannot be in the past for published pages."
@@ -7756,6 +7756,10 @@ msgstr "列名"
 msgid "Column Name cannot be empty"
 msgstr "列名不能为空"
 
+#: frappe/public/js/frappe/list/list_view.js:1124
+msgid "Column width cannot be saved because Disable Scrolling is enabled in List Settings"
+msgstr "列表设置中已启用“禁用滚动”，无法保存列宽。"
+
 #: frappe/public/js/frappe/form/grid_row.js:442
 msgid "Column Width"
 msgstr "列宽"
@@ -7770,7 +7774,7 @@ msgstr ""
 
 #: frappe/core/doctype/data_import/data_import.js:2499
 msgid "Column warnings"
-msgstr ""
+msgstr "列警告"
 
 #: frappe/core/doctype/data_import/data_import.js:178
 #: frappe/core/doctype/data_import/data_import.js:2391
@@ -7824,7 +7828,7 @@ msgstr "基于列"
 
 #: frappe/public/js/data_import_wizard.bundle.js:1044
 msgid "Columns matched"
-msgstr ""
+msgstr "已匹配列数"
 
 #: frappe/public/js/frappe/form/grid_import.js:1106
 #, python-brace-format
@@ -8040,7 +8044,7 @@ msgstr ""
 
 #: frappe/public/js/data_import_wizard.bundle.js:1190
 msgid "Complete the earlier steps before continuing."
-msgstr ""
+msgstr "请先完成前面的步骤。"
 
 #. Option for the 'Status' (Select) field in DocType 'Auto Repeat'
 #. Option for the 'Status' (Select) field in DocType 'Background Task'
@@ -8848,7 +8852,7 @@ msgstr ""
 
 #: frappe/core/doctype/data_import/data_import.js:557
 msgid "Could not load import file"
-msgstr ""
+msgstr "无法加载导入文件"
 
 #: frappe/public/js/frappe/ui/components/combobox.js:919
 msgid "Could not load options"
@@ -9227,7 +9231,7 @@ msgstr ""
 #: frappe/public/js/frappe/list/list_view.js:521
 msgctxt "Description of a list view shortcut"
 msgid "Create a new document"
-msgstr ""
+msgstr "新建单据"
 
 #: frappe/public/js/frappe/views/treeview.js:883
 msgctxt "Description of a tree view shortcut"
@@ -9281,7 +9285,7 @@ msgstr ""
 
 #: frappe/public/js/frappe/list/list_view.js:572
 msgid "Create from PDFs or images"
-msgstr ""
+msgstr "从 PDF 或图片创建"
 
 #: frappe/public/js/frappe/list/list_filter/layout_dialog.js:98
 msgid "Create layout"
@@ -9298,7 +9302,7 @@ msgstr "创建账号"
 #: frappe/public/js/frappe/list/list_view.js:928
 #, python-brace-format
 msgid "Create your first {0} to get started."
-msgstr ""
+msgstr "先创建第一条{0}记录。"
 
 #: frappe/workflow/doctype/workflow/workflow.js:16
 msgid "Create your workflow visually using the Workflow Builder."
@@ -11192,7 +11196,7 @@ msgstr "取决于"
 #: frappe/website/doctype/web_form/web_form.js:948
 #, python-brace-format
 msgid "Depends on: {0}"
-msgstr ""
+msgstr "依赖条件：{0}"
 
 #. Label of the deprecated (Check) field in DocType 'DocType'
 #: frappe/core/doctype/doctype/doctype.json:220
@@ -12808,7 +12812,7 @@ msgstr ""
 
 #: frappe/core/doctype/data_import/data_import.js:2840
 msgid "Download Failed Rows"
-msgstr ""
+msgstr "下载失败行"
 
 #: frappe/desk/page/backups/backups.js:14
 msgid "Download Files Backup"
@@ -12834,7 +12838,7 @@ msgstr ""
 
 #: frappe/core/doctype/data_import/data_import.js:2828
 msgid "Download Skipped Rows"
-msgstr ""
+msgstr "下载已跳过的行"
 
 #. Label of the download_template (Button) field in DocType 'Data Import'
 #: frappe/core/doctype/data_import/data_import.json:193
@@ -12906,7 +12910,7 @@ msgstr "从另一个页签拖拽一个分区(段)到这里"
 
 #: frappe/public/js/data_import_wizard.bundle.js:725
 msgid "Drag a CSV or Excel file here, or click to browse"
-msgstr ""
+msgstr "将 CSV 或 Excel 文件拖到此处，或点击选择文件"
 
 #: frappe/public/js/frappe/file_uploader/FileUploader.vue:14
 msgid "Drag and drop files here or upload from"
@@ -13018,7 +13022,7 @@ msgstr "重复记录"
 #: frappe/core/doctype/data_import/importer.py:1344
 #, python-brace-format
 msgid "Duplicate ID {0} in rows {1}"
-msgstr ""
+msgstr "标识 {0} 在以下行中重复出现：{1}"
 
 #: frappe/public/js/frappe/views/kanban_v2/kanban_page.js:1052
 msgid "Duplicate Kanban Board"
@@ -13385,7 +13389,7 @@ msgstr "编辑值"
 
 #: frappe/public/js/frappe/ui/filters/filter_list.js:437
 msgid "Edit filter"
-msgstr ""
+msgstr "编辑筛选条件"
 
 #: frappe/public/js/frappe/list/list_filter/layout_dialog.js:98
 msgid "Edit layout"
@@ -15523,7 +15527,7 @@ msgstr ""
 #: frappe/core/doctype/data_import/data_import.js:1949
 #: frappe/core/doctype/data_import/data_import.js:2042
 msgid "Failed to load import file"
-msgstr ""
+msgstr "无法加载导入文件"
 
 #: frappe/public/js/frappe/ui/user_settings_dialog.js:20
 msgid "Failed to load settings"
@@ -16248,7 +16252,7 @@ msgstr "不允许{0}文件类型"
 #: frappe/public/js/data_import_wizard.bundle.js:520
 #: frappe/public/js/frappe/form/grid_import.js:251
 msgid "File upload"
-msgstr ""
+msgstr "上传文件"
 
 #: frappe/public/js/frappe/file_uploader/FileUploader.vue:660
 msgid "File upload failed."
@@ -16357,7 +16361,7 @@ msgstr "过滤条件字段包含无效的反引号标记: {0}"
 
 #: frappe/core/doctype/data_import/data_import.js:2910
 msgid "Filter import log"
-msgstr ""
+msgstr "筛选导入日志"
 
 #: frappe/public/js/frappe/data_import/import_tree_preview.js:55
 msgid "Filter nodes"
@@ -16620,11 +16624,11 @@ msgstr ""
 
 #: frappe/public/js/data_import_wizard.bundle.js:6
 msgid "Fix issues"
-msgstr ""
+msgstr "处理问题"
 
 #: frappe/public/js/data_import_wizard.bundle.js:1041
 msgid "Fix issues summary"
-msgstr ""
+msgstr "问题处理摘要"
 
 #: frappe/public/js/print_format_builder/components/PrintFormatControls.vue:503
 msgid "Fixed text like a title or a note"
@@ -18005,7 +18009,7 @@ msgstr "转到工作区"
 
 #: frappe/core/doctype/data_import/data_import.js:2813
 msgid "Go to list"
-msgstr ""
+msgstr "前往列表"
 
 #: frappe/public/js/frappe/form/form.js:211
 msgid "Go to next record"
@@ -18247,7 +18251,7 @@ msgstr "Google设置"
 #: frappe/public/js/data_import_wizard.bundle.js:525
 #: frappe/public/js/frappe/form/grid_import.js:252
 msgid "Google Sheet"
-msgstr ""
+msgstr "Google 表格"
 
 #: frappe/utils/csvutils.py:258
 msgid "Google Sheets URL is invalid or not publicly accessible."
@@ -19962,12 +19966,12 @@ msgstr "导入压缩文件"
 
 #: frappe/core/doctype/data_import/data_import.js:827
 msgid "Import could not start. Please resolve the errors in the import file."
-msgstr ""
+msgstr "无法开始导入，请先修正导入文件中的错误。"
 
 #: frappe/core/doctype/data_import/data_import.js:2697
 #: frappe/core/doctype/data_import/data_import.js:2703
 msgid "Import failed"
-msgstr ""
+msgstr "导入失败"
 
 #. Label of the google_sheets_url (Data) field in DocType 'Data Import'
 #: frappe/core/doctype/data_import/data_import.json:207
@@ -19982,7 +19986,7 @@ msgstr ""
 
 #: frappe/core/doctype/data_import/data_import.js:3197
 msgid "Import log"
-msgstr ""
+msgstr "导入日志"
 
 #: frappe/flow/lib/resolver.py:69
 #, python-brace-format
@@ -19991,12 +19995,12 @@ msgstr ""
 
 #: frappe/public/js/data_import_wizard.bundle.js:448
 msgid "Import settings"
-msgstr ""
+msgstr "导入设置"
 
 #: frappe/public/js/data_import_wizard.bundle.js:373
 #: frappe/public/js/data_import_wizard.bundle.js:399
 msgid "Import steps"
-msgstr ""
+msgstr "导入步骤"
 
 #: frappe/core/doctype/data_import/importer.py:1098
 msgid "Import template should be of type .csv, .xlsx or .xls"
@@ -20013,7 +20017,7 @@ msgstr "导入超时，请重试"
 #: frappe/public/js/frappe/data_import/data_import_dialog.js:33
 #, python-brace-format
 msgid "Import {0}"
-msgstr ""
+msgstr "导入{0}"
 
 #. Option for the 'Type' (Select) field in DocType 'Flow Tool'
 #: frappe/core/doctype/data_import/importer.py:502
@@ -20033,14 +20037,14 @@ msgstr ""
 #: frappe/core/doctype/data_import/data_import.js:3013
 #, python-brace-format
 msgid "Importing row {0} of {1}"
-msgstr ""
+msgstr "正在导入第 {0} 行，共 {1} 行"
 
 #: frappe/core/doctype/data_import/data_import.js:897
 #: frappe/core/doctype/data_import/data_import.js:1046
 #: frappe/core/doctype/data_import/data_import.js:1380
 #: frappe/core/doctype/data_import/data_import.js:2996
 msgid "Importing your data"
-msgstr ""
+msgstr "正在导入数据"
 
 #: frappe/core/doctype/data_import/data_import.py:169
 #, python-brace-format
@@ -20568,7 +20572,7 @@ msgstr ""
 #: frappe/core/doctype/data_import/data_import.js:3035
 #: frappe/core/doctype/data_import/importer.py:498
 msgid "Inserted"
-msgstr ""
+msgstr "已新增"
 
 #: frappe/core/doctype/system_settings/system_settings.js:122
 msgid "Install it:"
@@ -23869,11 +23873,11 @@ msgstr ""
 
 #: frappe/core/doctype/data_import/data_import.js:663
 msgid "Loading import log"
-msgstr ""
+msgstr "正在加载导入日志"
 
 #: frappe/core/doctype/data_import/data_import.js:692
 msgid "Loading import preview..."
-msgstr ""
+msgstr "正在加载导入预览…"
 
 #: frappe/public/js/frappe/ui/components/combobox.js:1057
 msgid "Loading more..."
@@ -23882,11 +23886,11 @@ msgstr ""
 #: frappe/public/js/data_import_wizard.bundle.js:1096
 #: frappe/public/js/frappe/form/sidebar/attachments.js:225
 msgid "Loading preview..."
-msgstr ""
+msgstr "正在加载预览…"
 
 #: frappe/core/doctype/data_import/data_import.js:707
 msgid "Loading tree preview..."
-msgstr ""
+msgstr "正在加载树形预览…"
 
 #: frappe/desk/page/profile/profile.vue:247
 #: frappe/public/js/frappe/file_uploader/TreeNode.vue:45
@@ -24459,7 +24463,7 @@ msgstr "地图视图"
 
 #: frappe/public/js/frappe/data_import/import_preview.js:770
 msgid "Map each file column to a field. Save to apply changes."
-msgstr ""
+msgstr "为文件中的各列选择对应字段，然后保存映射。"
 
 #. Description of the 'Dynamic Route' (Check) field in DocType 'Web Page'
 #: frappe/website/doctype/web_page/web_page.json:295
@@ -24482,7 +24486,7 @@ msgstr ""
 
 #: frappe/core/doctype/data_import/data_import.js:2495
 msgid "Mapping warnings"
-msgstr ""
+msgstr "映射警告"
 
 #. Label of the mappings (Table) field in DocType 'DocType Settings Map'
 #: frappe/core/doctype/doctype_settings_map/doctype_settings_map.json:58
@@ -26366,7 +26370,7 @@ msgstr ""
 
 #: frappe/public/js/frappe/ui/filters/filter_list.js:437
 msgid "New filter"
-msgstr ""
+msgstr "新增筛选条件"
 
 #: frappe/public/js/frappe/ui/sidebar/dock_manager.js:575
 msgid "New item"
@@ -27076,7 +27080,7 @@ msgstr ""
 
 #: frappe/public/js/frappe/ui/filters/filter_list.js:332
 msgid "No filters applied"
-msgstr ""
+msgstr "未应用筛选条件"
 
 #: frappe/desk/doctype/number_card/number_card.js:381
 msgid "No filters available for this report"
@@ -27101,7 +27105,7 @@ msgstr ""
 
 #: frappe/public/js/data_import_wizard.bundle.js:1023
 msgid "No issues to fix"
-msgstr ""
+msgstr "没有需要处理的问题"
 
 #: frappe/public/js/print_format_builder/components/PrintSettingsPanel.vue:283
 msgid "No letter head"
@@ -27363,7 +27367,7 @@ msgstr "未选择任何行"
 
 #: frappe/core/doctype/data_import/data_import.js:2784
 msgid "No rows were imported"
-msgstr ""
+msgstr "没有导入任何行"
 
 #: frappe/public/js/frappe/form/doctype_settings/tabs/naming.js:275
 msgid "No rules found."
@@ -27451,7 +27455,7 @@ msgstr ""
 
 #: frappe/public/js/frappe/ui/filters/filter_list.js:366
 msgid "No value"
-msgstr ""
+msgstr "无值"
 
 #: frappe/public/js/print_format_builder/components/editor/FieldPreviewBarcode.vue:12
 msgid "No value to encode"
@@ -27464,7 +27468,7 @@ msgstr "没有要显示的值"
 
 #: frappe/public/js/data_import_wizard.bundle.js:1005
 msgid "No warnings or mapping issues were found. You can continue to import."
-msgstr ""
+msgstr "未发现警告或映射问题，可以继续导入。"
 
 #: frappe/core/doctype/role/role.js:747
 msgid "No workspaces found."
@@ -27483,7 +27487,7 @@ msgstr "无{0}"
 #: frappe/public/js/frappe/list/list_view.js:921
 #, python-brace-format
 msgid "No {0} created"
-msgstr ""
+msgstr "尚未创建{0}"
 
 #: frappe/public/js/frappe/list/list_view.js:920
 #: frappe/public/js/frappe/web_form/web_form_list.js:263
@@ -27757,7 +27761,7 @@ msgstr ""
 
 #: frappe/public/js/frappe/data_import/import_preview.js:379
 msgid "Not imported:"
-msgstr ""
+msgstr "未导入："
 
 #: frappe/core/doctype/page/page.py:67
 msgid "Not in Developer Mode"
@@ -27885,7 +27889,7 @@ msgstr "注意事项："
 
 #: frappe/public/js/frappe/list/list_view.js:929
 msgid "Nothing has been added yet."
-msgstr ""
+msgstr "尚未添加任何记录。"
 
 #: frappe/public/js/frappe/form/doctype_settings/registry.js:95
 msgid "Nothing here yet"
@@ -30675,7 +30679,7 @@ msgstr "请附加图像文件以设置信头HTML"
 #: frappe/core/doctype/data_import/data_import.js:1287
 #: frappe/core/doctype/data_import/data_import.js:1294
 msgid "Please attach an import file or provide a Google Sheets URL."
-msgstr ""
+msgstr "请附加导入文件或提供 Google 表格链接。"
 
 #: frappe/core/doctype/package_import/package_import.py:43
 msgid "Please attach the package"
@@ -30892,7 +30896,7 @@ msgstr "请首先选择单据类型"
 
 #: frappe/core/doctype/data_import/data_import.js:1280
 msgid "Please select Document Type and Import Type."
-msgstr ""
+msgstr "请选择单据类型和导入类型。"
 
 #: frappe/desk/doctype/global_search_settings/global_search_settings.js:119
 msgid "Please select Document Type first."
@@ -31349,7 +31353,7 @@ msgstr "准备报表"
 
 #: frappe/core/doctype/data_import/data_import.js:1386
 msgid "Preparing import..."
-msgstr ""
+msgstr "正在准备导入…"
 
 #: frappe/public/js/frappe/ui/keyboard.js:179
 #: frappe/public/js/frappe/ui/user_settings_dialog.js:896
@@ -33536,7 +33540,7 @@ msgstr "删除字段"
 #: frappe/public/js/frappe/ui/filters/filter.js:206
 #: frappe/public/js/frappe/ui/filters/filter_list.js:373
 msgid "Remove filter"
-msgstr ""
+msgstr "移除筛选条件"
 
 #: frappe/public/js/frappe/form/controls/text_editor.js:318
 msgid "Remove formatting"
@@ -34615,7 +34619,7 @@ msgstr "正在将'{2}'中'{1}'的长度恢复为{0}。设置为{3}将导致数�
 
 #: frappe/public/js/data_import_wizard.bundle.js:593
 msgid "Review pending imports"
-msgstr ""
+msgstr "查看待处理的导入任务"
 
 #: frappe/core/page/component_explorer/component_explorer.js:1650
 msgid "Revisiting a finished flow (factual completion)"
@@ -35138,11 +35142,11 @@ msgstr "明细表变更"
 
 #: frappe/core/doctype/data_import/data_import.js:2491
 msgid "Row errors"
-msgstr ""
+msgstr "数据行错误"
 
 #: frappe/core/doctype/data_import/importer.py:523
 msgid "Row validation failed"
-msgstr ""
+msgstr "数据行校验失败"
 
 #: frappe/core/doctype/data_import/data_import.js:2367
 #: frappe/core/doctype/data_import/data_import.js:3083
@@ -35255,11 +35259,11 @@ msgstr ""
 
 #: frappe/public/js/data_import_wizard.bundle.js:1043
 msgid "Rows checked"
-msgstr ""
+msgstr "已检查行数"
 
 #: frappe/public/js/data_import_wizard.bundle.js:1045
 msgid "Rows skipped"
-msgstr ""
+msgstr "已跳过行数"
 
 #. Label of the rule (Select) field in DocType 'Assignment Rule'
 #: frappe/automation/doctype/assignment_rule/assignment_rule.json:102
@@ -35748,7 +35752,7 @@ msgstr ""
 #: frappe/core/doctype/data_import/data_import.js:1354
 #: frappe/public/js/data_import_wizard.bundle.js:1256
 msgid "Save your changes before importing."
-msgstr ""
+msgstr "请先保存更改，再开始导入。"
 
 #: frappe/public/js/frappe/ui/sidebar/arrangement_editor.js:699
 msgid "Save your changes?"
@@ -36627,7 +36631,7 @@ msgstr ""
 
 #: frappe/public/js/data_import_wizard.bundle.js:491
 msgid "Select a Document Type to upload a file or Google Sheet."
-msgstr ""
+msgstr "请选择单据类型，再上传文件或提供 Google 表格链接。"
 
 #: frappe/public/js/print_format_builder/components/inspector/LinkedFieldRows.vue:14
 msgid "Select a field"
@@ -36705,7 +36709,7 @@ msgstr "选择日期"
 #: frappe/public/js/frappe/data_import/import_preview.js:718
 #: frappe/public/js/frappe/data_import/import_preview.js:743
 msgid "Select date format"
-msgstr ""
+msgstr "选择日期格式"
 
 #: frappe/public/js/frappe/ui/filters/filter.js:524
 msgid "Select date range"
@@ -36723,7 +36727,7 @@ msgstr ""
 
 #: frappe/public/js/frappe/data_import/import_preview.js:712
 msgid "Select format"
-msgstr ""
+msgstr "选择格式"
 
 #: frappe/core/page/component_explorer/component_explorer.js:253
 msgid "Select item"
@@ -37764,6 +37768,11 @@ msgstr "正在设置应用"
 msgid "Settings"
 msgstr "设置"
 
+#: frappe/public/js/frappe/list/list_view.js:2941
+#, python-brace-format
+msgid "Settings - {0}"
+msgstr "{0}设置"
+
 #. Label of the settings_doctype (Link) field in DocType 'DocType Settings Map
 #. Item'
 #: frappe/core/doctype/doctype_settings_map_item/doctype_settings_map_item.json:18
@@ -38449,12 +38458,12 @@ msgstr ""
 #: frappe/public/js/frappe/data_import/import_preview.js:493
 #, python-brace-format
 msgid "Showing all {0} rows"
-msgstr ""
+msgstr "显示全部 {0} 行"
 
 #: frappe/public/js/frappe/data_import/import_preview.js:491
 #, python-brace-format
 msgid "Showing first {0} rows of {1}"
-msgstr ""
+msgstr "共 {1} 行，显示前 {0} 行"
 
 #: frappe/public/js/frappe/views/reports/report_view.js:567
 msgid "Showing only Numeric fields from Report"
@@ -39336,7 +39345,7 @@ msgstr "序号"
 #: frappe/public/js/data_import_wizard.bundle.js:79
 #: frappe/public/js/frappe/data_import/import_preview.js:5
 msgid "Sr. No"
-msgstr ""
+msgstr "序号"
 
 #. Label of the stack_html (HTML) field in DocType 'Recorder Query'
 #: frappe/core/doctype/recorder/recorder.js:92
@@ -39575,7 +39584,7 @@ msgstr ""
 #: frappe/core/doctype/data_import/data_import.js:1332
 #: frappe/public/js/data_import_wizard.bundle.js:1189
 msgid "Start the import before opening the Import step."
-msgstr ""
+msgstr "请先开始导入，再打开导入步骤。"
 
 #: frappe/printing/doctype/print_format/print_format_list.js:63
 msgid "Start with"
@@ -39619,7 +39628,7 @@ msgstr ""
 #: frappe/core/doctype/data_import/data_import.js:1385
 #: frappe/core/doctype/data_import/data_import.js:1391
 msgid "Starting import..."
-msgstr ""
+msgstr "正在开始导入…"
 
 #. Label of the starts_on (Datetime) field in DocType 'Event'
 #: frappe/desk/doctype/event/event.json:113
@@ -42579,7 +42588,7 @@ msgstr "在幻灯片上面。"
 
 #: frappe/public/js/data_import_wizard.bundle.js:1001
 msgid "This import is complete. There are no pending warnings or mapping issues."
-msgstr ""
+msgstr "导入已完成，没有待处理的警告或映射问题。"
 
 #: frappe/templates/emails/user_invitation.html:4
 msgid "This invitation expires in 1 day."
@@ -42757,11 +42766,11 @@ msgstr ""
 
 #: frappe/core/doctype/data_import/importer.py:1564
 msgid "This row has fewer cells than the header — check for missing commas or columns"
-msgstr ""
+msgstr "此行的单元格少于表头，请检查是否缺少逗号或列。"
 
 #: frappe/core/doctype/data_import/importer.py:1566
 msgid "This row has more cells than the header — check for extra commas or columns"
-msgstr ""
+msgstr "此行的单元格多于表头，请检查是否有多余的逗号或列。"
 
 #: frappe/database/database.py:360
 msgid "This runs in a read-only transaction, so it can not write."
@@ -43393,6 +43402,10 @@ msgstr ""
 msgid "Toggle Required"
 msgstr ""
 
+#: frappe/core/doctype/data_import/data_import.js:2745
+msgid "Toggle error details"
+msgstr "展开或收起错误详情"
+
 #: frappe/public/js/frappe/form/toolbar.js:519
 msgid "Toggle Sidebar"
 msgstr "切换侧边栏"
@@ -43687,7 +43700,7 @@ msgstr "初始同步过程中要同步的邮件总数"
 
 #: frappe/core/doctype/data_import/data_import.js:2846
 msgid "Total rows"
-msgstr ""
+msgstr "总行数"
 
 #: frappe/public/js/frappe/views/reports/report_view.js:1343
 msgid "Totals"
@@ -45157,11 +45170,11 @@ msgstr "使用%表示任何非空值"
 
 #: frappe/core/doctype/data_import/data_import.js:1496
 msgid "Use 'Download Failed Rows' on the Failed metric, fix the errors and import again."
-msgstr ""
+msgstr "在失败统计项中选择“下载失败行”，修正错误后重新导入。"
 
 #: frappe/core/doctype/data_import/data_import.js:1504
 msgid "Use 'Download Skipped Rows' on the Skipped metric to export the skipped rows."
-msgstr ""
+msgstr "在跳过统计项中选择“下载已跳过的行”，即可导出这些行。"
 
 #. Label of the ascii_encode_password (Check) field in DocType 'Email Account'
 #: frappe/email/doctype/email_account/email_account.json:152
@@ -47999,7 +48012,7 @@ msgstr "可在 {0} 中设置日志保留天数让系统自动删除过期数据"
 #: frappe/core/doctype/data_import/data_import.js:1381
 #: frappe/core/doctype/data_import/data_import.js:2999
 msgid "You can continue other work while this runs. Progress updates will appear here."
-msgstr ""
+msgstr "导入期间可以继续处理其他工作，进度会在此处更新。"
 
 #: frappe/model/delete_doc.py:199
 #, python-brace-format
@@ -48272,7 +48285,7 @@ msgstr "您未被授权访问此单据"
 #: frappe/public/js/data_import_wizard.bundle.js:587
 #, python-brace-format
 msgid "You have 1 pending {0} import with a file attached."
-msgstr ""
+msgstr "你有 1 项待处理的{0}导入任务，已附加文件。"
 
 #: frappe/templates/emails/new_message.html:1
 msgid "You have a new message from:"
@@ -48312,7 +48325,7 @@ msgstr "待查看{0}"
 #: frappe/public/js/data_import_wizard.bundle.js:588
 #, python-brace-format
 msgid "You have {0} pending {1} imports with files attached."
-msgstr ""
+msgstr "你有 {0} 项待处理的{1}导入任务，均已附加文件。"
 
 #: frappe/rate_limiter.py:182 frappe/utils/print_format.py:64
 msgid "You hit the rate limit because of too many requests. Please try after sometime."
@@ -49912,7 +49925,7 @@ msgstr ""
 #: frappe/public/js/frappe/data_import/import_preview.js:745
 #, python-brace-format
 msgid "{0} (detected)"
-msgstr ""
+msgstr "{0}（自动识别）"
 
 #: frappe/automation_engine/schema_relationships.py:186
 #: frappe/public/js/frappe/data_import/data_exporter.js:328
@@ -50361,7 +50374,7 @@ msgstr "{0}字段"
 #: frappe/public/js/frappe/ui/filters/filter_list.js:681
 #, python-brace-format
 msgid "{0} filters applied"
-msgstr ""
+msgstr "已应用 {0} 个筛选条件"
 
 #: frappe/public/js/frappe/form/templates/set_sharing.html:35
 #: frappe/public/js/frappe/form/templates/set_sharing.html:53
@@ -51369,7 +51382,7 @@ msgstr "{0}第{1}行："
 #: frappe/public/js/data_import_wizard.bundle.js:124
 #, python-brace-format
 msgid "{0} rows"
-msgstr ""
+msgstr "{0} 行"
 
 #: frappe/public/js/frappe/form/footer/version_timeline_content_builder.js:302
 #, python-brace-format
@@ -51555,7 +51568,7 @@ msgstr ""
 #: frappe/public/js/frappe/list/list_view.js:107
 #, python-brace-format
 msgid "{0} uploaded files are waiting for review."
-msgstr ""
+msgstr "有 {0} 个已上传的文件待审核。"
 
 #: frappe/public/js/frappe/form/controls/multiselect_list.js:238
 #, python-brace-format
