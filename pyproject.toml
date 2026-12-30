@@ -25,7 +25,7 @@ dependencies = [
     # do NOT add loose requirements on PyMySQL versions.
     "PyMySQL==1.1.2",
     "pypdf==7.4.2",
-    "PyPika @ git+https://github.com/frappe/pypika@4c30998f151eddb6eba066cd87543401a39d2c66",
+    "PyPika @ git+https://cnb.cool/frappe/pypika.git",
     "mysqlclient==2.3.0",
     "PyQRCode~=1.2.1",
     "python-barcode~=0.16.1",
@@ -41,7 +41,7 @@ dependencies = [
     "cssutils~=2.15.0",
     "email-reply-parser~=0.5.12",
     "Faker~=40.43.0",
-    "gunicorn @ git+https://github.com/frappe/gunicorn@f189de0ec3143581d8826f707343fa36c3fb0184",
+    "gunicorn @ git+https://cnb.cool/frappe/gunicorn.git",
     "html5lib~=1.1",
     "ipython~=9.17.1",
     "ldap3~=2.9.1",
@@ -115,9 +115,9 @@ dependencies = [
 
 [project.urls]
 Homepage = "https://frappe.io/framework"
-Repository = "https://github.com/frappe/frappe.git"
+Repository = "https://cnb.cool/frappe/frappe.git"
 Documentation = "https://docs.frappe.io/framework"
-"Bug Reports" = "https://github.com/frappe/frappe/issues"
+"Bug Reports" = "https://cnb.cool/frappe/frappe/-/issues"
 
 [project.optional-dependencies]
 dev = [
